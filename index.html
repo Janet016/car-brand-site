@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adeyemi Performance &amp; Auto — Servicing, Repair &amp; Tuning</title>
+  <meta name="description" content="Independent performance garage for servicing, advanced diagnostics, ECU tuning, brakes, suspension and pre-purchase inspections. Book your bay today." />
+  <meta property="og:title" content="Adeyemi Performance &amp; Auto — Precision Engineering. Uncompromising Performance." />
+  <meta property="og:description" content="Servicing, repair and performance tuning carried out with precision. Transparent quotes, road-tested results." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Sora:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- TOP INFO BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner mono">
+      <span><i class="status-dot" aria-hidden="true"></i> WORKSHOP OPEN · <span data-cfg="city">Your City</span></span>
+      <div class="topbar-right">
+        <span data-cfg="hoursShort">MON–SAT · 8:00–18:00</span>
+        <a data-phone-link href="tel:+447000000000"><span data-cfg="phoneDisplay">+44 7000 000000</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Adeyemi Performance and Auto, back to top">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <path d="M18 3 L33 30 H25.5 L18 15.5 L10.5 30 H3 Z" fill="currentColor"/>
+          <path d="M14.5 25 H21.5" stroke="#0a0b0d" stroke-width="2.5"/>
+        </svg>
+        <span class="brand-text">
+          <strong data-cfg="shortName">ADEYEMI</strong>
+          <small>PERFORMANCE &amp; AUTO</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#estimator">Tuning &amp; estimates</a>
+        <a href="#work">Our work</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-gold btn-sm">Book a bay <span class="arrow" aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Mobile navigation">
+      <a href="#services">Services</a>
+      <a href="#estimator">Tuning &amp; estimates</a>
+      <a href="#work">Our work</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#booking" class="mobile-book">Book a bay ↗</a>
+    </nav>
+    <a class="mobile-call mono" data-phone-link href="tel:+447000000000">CALL <span data-cfg="phoneDisplay">+44 7000 000000</span></a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow mono reveal"><span class="gold-line" aria-hidden="true"></span> INDEPENDENT PERFORMANCE &amp; SERVICE WORKSHOP</div>
+            <h1 class="reveal" data-delay="1">Precision engineering.<br /><span class="gold-text">Uncompromising</span> performance.</h1>
+            <p class="hero-sub reveal" data-delay="2">
+              From routine servicing and factory-level diagnostics to ECU calibration and chassis setup — every job is inspected thoroughly, quoted upfront, and road-tested before it leaves the bay.
+            </p>
+            <div class="hero-cta reveal" data-delay="3">
+              <a href="#booking" class="btn btn-gold">Book a service <span class="arrow" aria-hidden="true">↗</span></a>
+              <a href="#estimator" class="btn btn-outline">Get an instant estimate <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-assurances reveal" data-delay="4">
+              <div><span class="mono">✓</span> Written quotes before work</div>
+              <div><span class="mono">✓</span> Approval before extra costs</div>
+              <div><span class="mono">✓</span> OEM &amp; OE-approved parts</div>
+            </div>
+          </div>
+
+          <!-- TELEMETRY CARD -->
+          <div class="telemetry-card reveal" data-delay="2">
+            <div class="tele-head">
+              <span class="mono tele-title">BAY 01 · LIVE BENCH READOUT</span>
+              <span class="mono tele-badge"><i class="status-dot"></i> ACTIVE</span>
+            </div>
+            <div class="tele-main">
+              <div class="tele-gauge">
+                <svg viewBox="0 0 200 120" aria-hidden="true">
+                  <path d="M 20 105 A 80 80 0 0 1 180 105" fill="none" stroke="rgba(244,242,237,0.09)" stroke-width="12" stroke-linecap="round"/>
+                  <path id="gaugeArc" d="M 20 105 A 80 80 0 0 1 180 105" fill="none" stroke="#c9a45c" stroke-width="12" stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="95"/>
+                </svg>
+                <div class="tele-gauge-center">
+                  <strong id="teleBhp">412</strong>
+                  <span class="mono">BHP · SAMPLE BENCH</span>
+                </div>
+              </div>
+              <div class="tele-bars" id="teleBars">
+                <div class="tele-bar"><div class="mono"><span>OIL TEMP</span><b>96°C</b></div><i><em style="width:62%"></em></i></div>
+                <div class="tele-bar"><div class="mono"><span>BOOST</span><b>1.4 BAR</b></div><i><em style="width:74%"></em></i></div>
+                <div class="tele-bar"><div class="mono"><span>IGNITION</span><b>+8.5°</b></div><i><em style="width:58%"></em></i></div>
+                <div class="tele-bar"><div class="mono"><span>AFR</span><b>11.8 λ</b></div><i><em style="width:80%"></em></i></div>
+              </div>
+            </div>
+            <div class="tele-foot mono">
+              <span id="teleLog">LOG: CALIBRATION VERIFIED · NO DTC CODES</span>
+              <button type="button" id="rerunBench" class="tele-btn">↻ Re-run</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SHOWROOM CAR STAGE -->
+        <div class="car-stage reveal" data-delay="3">
+          <div class="stage-tag mono stage-tag-tl">OEM+ BUILD STANDARD <span>·</span> SHOWROOM ILLUSTRATION</div>
+          <div class="stage-tag mono stage-tag-tr">EST. SPEC / DYNO-VERIFIED</div>
+
+          <svg class="car-svg" viewBox="0 0 920 380" role="img" aria-label="Stylized performance coupe side profile">
+            <defs>
+              <linearGradient id="bodyPaint" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#2a2f3a"/>
+                <stop offset="45%" stop-color="#171a21"/>
+                <stop offset="100%" stop-color="#0c0d11"/>
+              </linearGradient>
+              <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#343b49"/>
+                <stop offset="100%" stop-color="#12151b"/>
+              </linearGradient>
+              <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#eef1f6"/>
+                <stop offset="50%" stop-color="#9aa1ad"/>
+                <stop offset="100%" stop-color="#e2e6ee"/>
+              </linearGradient>
+              <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#c9a45c" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#c9a45c" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="headlightGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+
+            <!-- Floor -->
+            <ellipse cx="455" cy="350" rx="420" ry="28" fill="url(#floorGlow)"/>
+            <line x1="40" y1="350" x2="880" y2="350" stroke="rgba(201,164,92,0.35)" stroke-width="1"/>
+
+            <!-- Rear wheel -->
+            <g class="wheel" transform="translate(675 280)">
+              <circle r="70" fill="#0a0b0e" stroke="#282c35" stroke-width="2"/>
+              <circle r="60" fill="none" stroke="#171a20" stroke-width="3"/>
+              <circle r="47" fill="url(#rimGrad)"/>
+              <circle r="41" fill="#101217"/>
+              <circle r="32" fill="#333842" stroke="#4c535f" stroke-width="1"/>
+              <g class="spokes" stroke="#dfe3eb" stroke-width="4.2" stroke-linecap="round">
+                <line x1="0" y1="-10" x2="0" y2="-43"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(36)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(72)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(108)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(144)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(180)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(216)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(252)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(288)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(324)"/>
+              </g>
+              <rect x="17" y="-24" width="13" height="36" rx="4" fill="#c9a45c"/>
+              <circle r="10" fill="#c9a45c" stroke="#101217" stroke-width="2"/>
+            </g>
+
+            <!-- Front wheel -->
+            <g class="wheel" transform="translate(225 280)">
+              <circle r="70" fill="#0a0b0e" stroke="#282c35" stroke-width="2"/>
+              <circle r="60" fill="none" stroke="#171a20" stroke-width="3"/>
+              <circle r="47" fill="url(#rimGrad)"/>
+              <circle r="41" fill="#101217"/>
+              <circle r="32" fill="#333842" stroke="#4c535f" stroke-width="1"/>
+              <g class="spokes" stroke="#dfe3eb" stroke-width="4.2" stroke-linecap="round">
+                <line x1="0" y1="-10" x2="0" y2="-43"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(36)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(72)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(108)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(144)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(180)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(216)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(252)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(288)"/>
+                <line x1="0" y1="-10" x2="0" y2="-43" transform="rotate(324)"/>
+              </g>
+              <rect x="17" y="-24" width="13" height="36" rx="4" fill="#c9a45c"/>
+              <circle r="10" fill="#c9a45c" stroke="#101217" stroke-width="2"/>
+            </g>
+
+            <!-- Body shell -->
+            <path d="M 56 292
+                     C 48 278, 50 248, 66 236
+                     C 92 220, 132 214, 176 206
+                     C 224 196, 268 176, 318 146
+                     C 344 130, 372 124, 410 123
+                     L 506 123
+                     C 548 123, 580 132, 618 158
+                     L 700 172
+                     C 766 178, 812 186, 830 204
+                     C 842 218, 844 260, 834 288
+                     L 824 296
+                     L 759.5 296
+                     A 86 86 0 0 0 590.5 296
+                     L 309.5 296
+                     A 86 86 0 0 0 140.5 296 Z"
+                  fill="url(#bodyPaint)" stroke="#454c5b" stroke-width="1.5"/>
+
+            <!-- Glasshouse -->
+            <path d="M 248 191 L 326 150 C 348 138, 372 132, 408 131 L 504 131
+                     C 540 131, 566 139, 602 164 L 622 174 L 510 180 L 392 182 Z"
+                  fill="url(#glassGrad)" stroke="#586172" stroke-width="1.2"/>
+            <path d="M 448 130 L 452 181" stroke="#101217" stroke-width="6"/>
+
+            <!-- Shoulder & detail lines -->
+            <path d="M 66 238 C 250 212, 520 190, 830 206" fill="none" stroke="rgba(231,200,131,0.28)" stroke-width="1.4"/>
+            <path d="M 414 188 L 404 288" fill="none" stroke="#090a0d" stroke-width="1.5"/>
+            <rect x="382" y="195" width="20" height="4" rx="2" fill="#c9a45c" opacity="0.85"/>
+            <path d="M 528 204 L 574 210 L 564 244 L 520 236 Z" fill="#0a0b0e" stroke="#2f3540" stroke-width="1"/>
+
+            <!-- Headlight / Taillight / Aero -->
+            <polygon points="68,236 124,221 138,228 80,248" fill="#f7e9c8" filter="url(#headlightGlow)"/>
+            <polygon points="786,190 829,203 831,213 792,201" fill="#e0523c"/>
+            <path d="M 52 294 L 138 297" stroke="#c9a45c" stroke-width="2.5"/>
+            <path d="M 312 291 L 588 291" stroke="#c9a45c" stroke-width="2"/>
+            <path d="M 760 297 L 828 296" stroke="#c9a45c" stroke-width="2.5"/>
+          </svg>
+
+          <div class="stage-foot mono">
+            <span>CAMBER -2.0°</span>
+            <span>GEOMETRY ALIGNED</span>
+            <span class="stage-foot-gold">TORQUE APPLIED &amp; MARKED</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALISMS STRIP -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>ADVANCED DIAGNOSTICS <i>◆</i></span>
+        <span>ECU CALIBRATION <i>◆</i></span>
+        <span>PERFORMANCE SERVICING <i>◆</i></span>
+        <span>BRAKES &amp; SUSPENSION <i>◆</i></span>
+        <span>PRE-PURCHASE INSPECTION <i>◆</i></span>
+        <span>ADVANCED DIAGNOSTICS <i>◆</i></span>
+        <span>ECU CALIBRATION <i>◆</i></span>
+        <span>PERFORMANCE SERVICING <i>◆</i></span>
+        <span>BRAKES &amp; SUSPENSION <i>◆</i></span>
+        <span>PRE-PURCHASE INSPECTION <i>◆</i></span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="mono section-index">01 / CAPABILITIES</div>
+          <h2>Everything your car needs.<br />Under <span class="gold-text">one roof.</span></h2>
+          <p>Whether it's a routine service, an intermittent fault nobody else can find, or a performance package built properly from the start — we do it with precision and explain every step.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 3v6M20 31v6M3 20h6M31 20h6" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <span class="mono service-num">S·01</span>
+            <h3>Servicing &amp; Maintenance</h3>
+            <p>Manufacturer-schedule servicing without the main-dealer invoice. Protects your warranty using OEM and OE-quality parts.</p>
+            <ul class="service-list">
+              <li>Major &amp; minor scheduled services</li>
+              <li>Oil, filters, spark plugs &amp; fluids</li>
+              <li>Service indicator reset &amp; digital log</li>
+            </ul>
+            <button type="button" class="service-book" data-book-service="Servicing & Maintenance">Book this service <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card reveal" data-delay="1">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M3 22h8l4-11 6 20 5-14 3 5h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="mono service-num">S·02</span>
+            <h3>Advanced Diagnostics</h3>
+            <p>Warning lights, drivability faults and mysterious gremlins traced methodically — not by guessing and swapping parts.</p>
+            <ul class="service-list">
+              <li>Dealer-level fault code scanning</li>
+              <li>Live data &amp; wiring/oscilloscope tests</li>
+              <li>Clear written fault report</li>
+            </ul>
+            <button type="button" class="service-book" data-book-service="Diagnostics & Fault Finding">Book this service <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card reveal" data-delay="2">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><rect x="10" y="10" width="20" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="15" y="15" width="10" height="10" rx="1" fill="currentColor"/><path d="M14 4v6M20 4v6M26 4v6M14 30v6M20 30v6M26 30v6M4 14h6M4 20h6M4 26h6M30 14h6M30 20h6M30 26h6" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <span class="mono service-num">S·03</span>
+            <h3>ECU Tuning &amp; Performance</h3>
+            <p>Tailored Stage 1 and Stage 2 calibrations built for smooth drivability, safe temperatures and repeatable real-world power.</p>
+            <ul class="service-list">
+              <li>Custom ECU &amp; TCU calibration</li>
+              <li>Intake, intercooler &amp; downpipe packages</li>
+              <li>Before/after health checks &amp; logs</li>
+            </ul>
+            <button type="button" class="service-book" data-book-service="ECU Tuning & Performance">Book this service <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><circle cx="16" cy="20" r="12" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 10h6a2 2 0 012 2v16a2 2 0 01-2 2h-6V10z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <span class="mono service-num">S·04</span>
+            <h3>Brakes &amp; Suspension</h3>
+            <p>Stopping power and chassis confidence — from track-biased big brake kits to everyday handling refreshes and geometry.</p>
+            <ul class="service-list">
+              <li>Big brake kits, pads, discs &amp; lines</li>
+              <li>Coilovers, bushings &amp; top mounts</li>
+              <li>Alignment &amp; geometry setup</li>
+            </ul>
+            <button type="button" class="service-book" data-book-service="Brakes & Suspension">Book this service <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card reveal" data-delay="1">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M5 24h9l4-10h14a4 4 0 014 4v4a4 4 0 01-4 4H18l-4-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M36 18h2M36 22h2M36 26h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <span class="mono service-num">S·05</span>
+            <h3>Exhaust &amp; Forced Induction</h3>
+            <p>Better response, better sound, lower temperatures — turbo, intercooler and exhaust upgrades fitted cleanly.</p>
+            <ul class="service-list">
+              <li>Turbos, actuators &amp; boost leaks</li>
+              <li>Intercoolers, charge pipes &amp; intakes</li>
+              <li>Cat-back &amp; valved exhaust systems</li>
+            </ul>
+            <button type="button" class="service-book" data-book-service="Exhaust & Forced Induction">Book this service <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card reveal" data-delay="2">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><rect x="8" y="7" width="24" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 16l2 2 4-4M22 16h6M14 24l2 2 4-4M22 24h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="mono service-num">S·06</span>
+            <h3>Pre-Purchase Inspections</h3>
+            <p>Buy with your eyes open. A thorough mechanical and computer inspection before you commit to a performance car.</p>
+            <ul class="service-list">
+              <li>Compression/leakdown &amp; fault history</li>
+              <li>Accident, paint &amp; wear checks</li>
+              <li>Photo report + honest verdict</li>
+            </ul>
+            <button type="button" class="service-book" data-book-service="Pre-Purchase Inspection">Book this service <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTIMATOR -->
+    <section class="section section-alt" id="estimator">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="mono section-index">02 / BUILD &amp; SERVICE ESTIMATOR</div>
+          <h2>Scope it before<br />you <span class="gold-text">book it.</span></h2>
+          <p>Choose your vehicle and what you want done. We'll show you the likely scope, timeframe, and an indicative cost band — then pre-fill your booking request in one click.</p>
+        </div>
+
+        <div class="estimator reveal">
+          <div class="est-controls">
+            <div class="est-group">
+              <span class="mono est-label">1 · VEHICLE TYPE</span>
+              <div class="est-options" id="vehicleOptions" role="group" aria-label="Vehicle type">
+                <button type="button" class="est-opt is-active" data-vehicle="coupe">Sports coupe</button>
+                <button type="button" class="est-opt" data-vehicle="saloon">Performance saloon</button>
+                <button type="button" class="est-opt" data-vehicle="hatch">Hot hatch</button>
+                <button type="button" class="est-opt" data-vehicle="suv">SUV / 4x4</button>
+                <button type="button" class="est-opt" data-vehicle="classic">Modern classic</button>
+              </div>
+            </div>
+            <div class="est-group">
+              <span class="mono est-label">2 · WHAT ARE WE DOING?</span>
+              <div class="est-options" id="serviceOptions" role="group" aria-label="Job type">
+                <button type="button" class="est-opt is-active" data-job="service">Major service</button>
+                <button type="button" class="est-opt" data-job="diagnostics">Diagnostics</button>
+                <button type="button" class="est-opt" data-job="brakes">Brakes &amp; chassis</button>
+                <button type="button" class="est-opt" data-job="stage1">Stage 1</button>
+                <button type="button" class="est-opt" data-job="stage2">Stage 2</button>
+                <button type="button" class="est-opt" data-job="inspection">Pre-purchase check</button>
+              </div>
+            </div>
+            <p class="est-disclaimer mono">INDICATIVE PLACEHOLDER PRICING · FINAL QUOTE ALWAYS APPROVED BY YOU BEFORE WORK</p>
+          </div>
+
+          <div class="est-result" aria-live="polite">
+            <div class="est-result-top mono"><span id="estCode">PKG · COUPE · MAJOR SERVICE</span><span class="gold-text">SCOPE SUMMARY</span></div>
+            <h3 id="estTitle">Performance coupe — Major service</h3>
+            <ul class="est-scope" id="estScope"></ul>
+            <div class="est-metrics">
+              <div><span class="mono">TYPICAL BAY TIME</span><strong id="estTime">1 day</strong></div>
+              <div><span class="mono">INDICATIVE RANGE</span><strong id="estPrice" class="gold-text">£480–£750</strong></div>
+            </div>
+            <button type="button" class="btn btn-gold btn-full" id="estBookBtn">Request this job <span class="arrow" aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / GALLERY -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="mono section-index">03 / FEATURED WORK</div>
+          <h2>Built right.<br /><span class="gold-text">Measured</span> properly.</h2>
+          <p>Sample project showcases below — swap in your own customer cars, dyno sheets and before/after photos. Every build leaves with the work documented.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <div class="work-visual work-visual-1" aria-hidden="true">
+              <span class="mono work-badge">EXAMPLE BUILD</span>
+              <svg viewBox="0 0 200 120"><circle cx="100" cy="60" r="44" fill="none" stroke="#c9a45c" stroke-opacity=".35" stroke-width="2"/><circle cx="100" cy="60" r="30" fill="none" stroke="#c9a45c" stroke-opacity=".6" stroke-width="2"/><circle cx="100" cy="60" r="8" fill="#c9a45c"/><rect x="124" y="32" width="18" height="44" rx="4" fill="#c9a45c"/></svg>
+            </div>
+            <div class="work-body">
+              <span class="mono work-cat">CHASSIS &amp; BRAKES</span>
+              <h3>Track-Day Fast Road Setup</h3>
+              <p>Big brake conversion, fluid flush, coilover fitment and alignment geometry dialled in for road comfort and track consistency.</p>
+              <div class="chip-row mono"><span>BBK FITTED</span><span>GEOMETRY</span><span>ROAD TESTED</span></div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-delay="1">
+            <div class="work-visual work-visual-2" aria-hidden="true">
+              <span class="mono work-badge">EXAMPLE BUILD</span>
+              <svg viewBox="0 0 200 120"><path d="M20 90 C60 88, 85 82, 105 52 C120 30, 145 24, 180 22" fill="none" stroke="#c9a45c" stroke-width="3"/><path d="M20 90 C60 89, 95 88, 130 66 C150 54, 165 50, 180 48" fill="none" stroke="rgba(244,242,237,0.3)" stroke-width="2" stroke-dasharray="4 4"/><path d="M20 20v70h160" fill="none" stroke="rgba(244,242,237,0.2)" stroke-width="1.5"/></svg>
+            </div>
+            <div class="work-body">
+              <span class="mono work-cat">ECU CALIBRATION</span>
+              <h3>Stage 1 Daily Driver Calibration</h3>
+              <p>Smooth torque delivery on the street, clean spool and safe thermal headroom — logged and verified in all driving conditions.</p>
+              <div class="chip-row mono"><span>STAGE 1</span><span>LOG VERIFIED</span><span>OEM+ DRIVEABILITY</span></div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-delay="2">
+            <div class="work-visual work-visual-3" aria-hidden="true">
+              <span class="mono work-badge">EXAMPLE BUILD</span>
+              <svg viewBox="0 0 200 120"><path d="M40 96 C30 70, 55 58, 40 34 C32 20, 52 14, 60 24 C74 42, 50 54, 66 76" fill="none" stroke="#c9a45c" stroke-width="2.5"/><path d="M95 24h70M95 48h70M95 72h70M95 96h40" stroke="rgba(244,242,237,0.25)" stroke-width="3" stroke-linecap="round"/></svg>
+            </div>
+            <div class="work-body">
+              <span class="mono work-cat">COOLING &amp; INDUCTION</span>
+              <h3>Boost &amp; Thermal Refresh</h3>
+              <p>Boost leak traced and cured, upgraded intercooler core fitted, charge pipes pressure-tested and mapped for summer heat.</p>
+              <div class="chip-row mono"><span>PRESSURE TESTED</span><span>INTERCOOLER</span><span>LOWER IATS</span></div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-delay="3">
+            <div class="work-visual work-visual-4" aria-hidden="true">
+              <span class="mono work-badge">EXAMPLE BUILD</span>
+              <svg viewBox="0 0 200 120"><rect x="40" y="30" width="120" height="64" rx="8" fill="none" stroke="rgba(244,242,237,0.25)" stroke-width="2"/><path d="M56 50h36M56 66h24M108 50h34M108 66h22" stroke="#c9a45c" stroke-width="3" stroke-linecap="round"/><circle cx="144" cy="78" r="6" fill="none" stroke="#c9a45c" stroke-width="2"/></svg>
+            </div>
+            <div class="work-body">
+              <span class="mono work-cat">FAULT FINDING</span>
+              <h3>The "Impossible" Electrical Fault</h3>
+              <p>Intermittent misfire and limp mode chased across three previous garages — isolated to a chafed harness with an oscilloscope.</p>
+              <div class="chip-row mono"><span>SCOPE TRACE</span><span>HARNESS REPAIR</span><span>FAULT CLEARED</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="mono section-index">04 / HOW THE WORKSHOP RUNS</div>
+          <h2>No guesswork.<br />No <span class="gold-text">surprise bills.</span></h2>
+          <p>You always know what's wrong, what it costs, and why we recommend it — before a single bolt is turned.</p>
+        </div>
+        <div class="process-grid">
+          <div class="step reveal">
+            <span class="mono step-num">01</span>
+            <h3>Book your bay</h3>
+            <p>Send a WhatsApp message, call, or use the booking form. Tell us the symptoms or the goal — photos and videos of faults help.</p>
+          </div>
+          <div class="step reveal" data-delay="1">
+            <span class="mono step-num">02</span>
+            <h3>Diagnose &amp; approve</h3>
+            <p>We inspect and test properly, then send a clear, itemised quote with photos and options. Nothing extra happens without your yes.</p>
+          </div>
+          <div class="step reveal" data-delay="2">
+            <span class="mono step-num">03</span>
+            <h3>Repair or build</h3>
+            <p>Work is carried out to manufacturer torque specs using OEM or OE-approved parts, with old parts available for you to see.</p>
+          </div>
+          <div class="step reveal" data-delay="3">
+            <span class="mono step-num">04</span>
+            <h3>Road test &amp; handover</h3>
+            <p>Every car is road-tested, fault codes re-scanned, and handed over with a written summary and any service history updated.</p>
+          </div>
+        </div>
+
+        <div class="standards reveal">
+          <div class="standard"><strong>Itemised written quotes</strong><p>Parts, labour and options broken down clearly.</p></div>
+          <div class="standard"><strong>OEM &amp; OE-quality parts</strong><p>Genuine, OEM or trusted aftermarket — your choice.</p></div>
+          <div class="standard"><strong>Documented workmanship</strong><p>Torque settings, torque marks and photos on file.</p></div>
+          <div class="standard"><strong>Straight-talking advice</strong><p>If a mod or repair isn't worth it, we'll say so.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <div class="mono section-index">05 / FAQ</div>
+          <h2>Before you<br /><span class="gold-text">drop the keys.</span></h2>
+          <p>Have a question about your specific car? Call or WhatsApp us and speak directly to the workshop.</p>
+          <a data-phone-link href="tel:+447000000000" class="text-link mono">CALL THE WORKSHOP ↗</a>
+        </div>
+        <div class="faq-list reveal" data-delay="1">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button"><span>Will using an independent garage affect my warranty?</span><i aria-hidden="true">+</i></button>
+            <div class="faq-a"><p>No — in most regions, manufacturer servicing can be carried out by an independent garage without voiding your warranty, provided approved parts and scheduled procedures are used and recorded. We service to schedule and keep clear digital paperwork.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button"><span>Can I choose between genuine OEM and aftermarket parts?</span><i aria-hidden="true">+</i></button>
+            <div class="faq-a"><p>Yes. Your quote can show both options side by side — genuine OEM, OE-manufacturer (same factory, different box), or quality aftermarket — with honest pros and cons for each.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button"><span>Is a Stage 1 tune safe for my daily driver?</span><i aria-hidden="true">+</i></button>
+            <div class="faq-a"><p>When the car is healthy first and the calibration is tailored to its hardware and fuel quality, Stage 1 is designed to stay well within safe limits. We always check engine health before mapping — never tune around an existing fault.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button"><span>Do you need to keep the car overnight?</span><i aria-hidden="true">+</i></button>
+            <div class="faq-a"><p>Routine servicing and brakes are usually same-day. Diagnostics on intermittent faults, tuning development or larger builds may need 1–3 days. We confirm expected turnaround when we quote.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button"><span>Do you work on my make of car?</span><i aria-hidden="true">+</i></button>
+            <div class="faq-a"><p>We service and repair most European, Japanese and Korean petrol and diesel vehicles, with a special focus on performance models. Send us your make, model and year on WhatsApp to confirm before booking.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false" type="button"><span>What happens if you find something else while working?</span><i aria-hidden="true">+</i></button>
+            <div class="faq-a"><p>We stop, photograph it, and message you with the finding and price options. No additional work or charges happen until you approve them.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking-section" id="booking">
+      <div class="booking-glow" aria-hidden="true"></div>
+      <div class="container booking-grid">
+        <div class="booking-info reveal">
+          <div class="mono section-index">06 / BOOK THE WORKSHOP</div>
+          <h2>Get your car<br />in the <span class="gold-text">bay.</span></h2>
+          <p>Send your details via WhatsApp for the fastest reply, or straight to email. Include your registration or VIN and we'll check parts fitment up front.</p>
+
+          <div class="info-cards">
+            <a class="info-card" data-phone-link href="tel:+447000000000">
+              <span class="mono">CALL THE WORKSHOP</span>
+              <strong data-cfg="phoneDisplay">+44 7000 000000</strong>
+            </a>
+            <a class="info-card" data-email-link href="mailto:service@adeyemiperformance.com">
+              <span class="mono">EMAIL SERVICE DESK</span>
+              <strong class="info-email" data-cfg="email">service@adeyemiperformance.com</strong>
+            </a>
+            <div class="info-card">
+              <span class="mono">ADDRESS</span>
+              <strong data-cfg="addressFull">Unit 12, Precision Industrial Park, Your City</strong>
+            </div>
+            <div class="info-card">
+              <span class="mono">OPENING HOURS</span>
+              <div class="hours-list" id="hoursList"></div>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" aria-label="Map placeholder">
+            <div class="map-grid" aria-hidden="true"></div>
+            <div class="map-pin" aria-hidden="true">
+              <svg viewBox="0 0 32 40" width="32" height="40"><path d="M16 1C7.7 1 1 7.7 1 16c0 11 15 23 15 23s15-12 15-23C31 7.7 24.3 1 16 1z" fill="#c9a45c"/><circle cx="16" cy="15" r="6" fill="#0a0b0d"/></svg>
+            </div>
+            <span class="mono map-label">MAP AREA · <span data-cfg="addressLine1">Unit 12, Precision Industrial Park</span></span>
+          </div>
+        </div>
+
+        <div class="booking-card reveal" data-delay="1">
+          <div class="booking-card-head">
+            <h3>Request a booking</h3>
+            <span class="mono">RESPONSE WITHIN 1 WORKING DAY</span>
+          </div>
+          <form id="bookingForm">
+            <div class="form-2col">
+              <div class="form-row">
+                <label for="bName">Your name *</label>
+                <input id="bName" name="name" type="text" placeholder="Full name" required />
+              </div>
+              <div class="form-row">
+                <label for="bPhone">Phone / WhatsApp *</label>
+                <input id="bPhone" name="phone" type="tel" placeholder="Best contact number" required />
+              </div>
+            </div>
+            <div class="form-2col">
+              <div class="form-row">
+                <label for="bVehicle">Vehicle make &amp; model *</label>
+                <input id="bVehicle" name="vehicle" type="text" placeholder="e.g. BMW M340i, 2021" required />
+              </div>
+              <div class="form-row">
+                <label for="bReg">Registration / VIN (optional)</label>
+                <input id="bReg" name="reg" type="text" placeholder="Helps check parts" />
+              </div>
+            </div>
+            <div class="form-2col">
+              <div class="form-row">
+                <label for="bService">Service needed *</label>
+                <select id="bService" name="service" required>
+                  <option>Servicing &amp; Maintenance</option>
+                  <option>Diagnostics &amp; Fault Finding</option>
+                  <option>ECU Tuning &amp; Performance</option>
+                  <option>Brakes &amp; Suspension</option>
+                  <option>Exhaust &amp; Forced Induction</option>
+                  <option>Pre-Purchase Inspection</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="bDate">Preferred date</label>
+                <input id="bDate" name="date" type="date" />
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="bNotes">Tell us about the issue or goal</label>
+              <textarea id="bNotes" name="notes" rows="4" placeholder="Symptoms, warning lights, noises, or the build spec you're aiming for..."></textarea>
+            </div>
+            <div class="booking-actions">
+              <button type="submit" class="btn btn-gold btn-full" data-send="whatsapp">Send via WhatsApp <span class="arrow" aria-hidden="true">↗</span></button>
+              <button type="button" class="btn btn-outline btn-full" id="sendEmailBtn">Send by email</button>
+            </div>
+            <p class="form-note mono" id="bookingNote">NO ACCOUNT NEEDED · OPENS YOUR WHATSAPP OR EMAIL APP WITH DETAILS READY.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3 L33 30 H25.5 L18 15.5 L10.5 30 H3 Z" fill="currentColor"/></svg>
+          <span class="brand-text"><strong data-cfg="shortName">ADEYEMI</strong><small>PERFORMANCE &amp; AUTO</small></span>
+        </a>
+        <p>Independent servicing, diagnostics and performance tuning. <span data-cfg="city">Your City</span>.</p>
+        <p class="mono disclaimer">INDEPENDENT WORKSHOP · NOT AN AUTHORISED DEALER OF ANY MANUFACTURER</p>
+      </div>
+      <div class="footer-col">
+        <span class="mono footer-label">NAVIGATE</span>
+        <a href="#services">Services</a>
+        <a href="#estimator">Estimator</a>
+        <a href="#work">Featured work</a>
+        <a href="#booking">Book a bay</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono footer-label">CONTACT</span>
+        <a data-phone-link href="tel:+447000000000"><span data-cfg="phoneDisplay">+44 7000 000000</span></a>
+        <a data-wa-link href="https://wa.me/447000000000" target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a>
+        <a data-email-link href="mailto:service@adeyemiperformance.com">Email ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom mono">
+      <span>© <span id="year">2026</span> <span data-cfg="brandName">Adeyemi Performance &amp; Auto</span></span>
+      <span>PRECISION FIRST · QUOTED UPFRONT · ROAD TESTED</span>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE BAR -->
+  <div class="mobile-cta-bar">
+    <a data-phone-link href="tel:+447000000000" class="m-bar-call">Call</a>
+    <a href="#booking" class="m-bar-book">Book a bay ↗</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
